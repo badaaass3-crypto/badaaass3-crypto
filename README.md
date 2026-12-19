@@ -5,7 +5,11 @@
     <img src="https://raw.githubusercontent.com/abozanona/pacman-contribution-graph/main/assets/demo/pacman.svg" alt="Pacman Animation Preview" />
   </picture>
 </div>
+
 <br>
+
 <p align="center">
   <img src="https://github-profiles-insights.vercel.app/api/contrib-3d?username=badaaass3-crypto&style=alberto&animate=true" alt="torvalds's GitHub 3D Contribution" />
 </p>
+
+<br>
